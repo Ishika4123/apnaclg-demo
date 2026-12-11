@@ -1,4 +1,4 @@
 # apnaclg-demo
 This is my first Git Directory
 <br>
-Author - Ishika Prajapati
+Author - Ishika Prajapati (user name)
